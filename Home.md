@@ -21,7 +21,7 @@ problems = {
    3: problem3, ... }
 
 if( len(sys.argv) == 1 ):
-    assert
+    pass
 else:
     problem_num = sys.argv[1]
     print "Run -> Problem" + problem_num
