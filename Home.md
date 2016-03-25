@@ -31,4 +31,4 @@ else:
 # List
 | HW | Period | Desc.                               |Due date. | Link | Solution |
 |----|--------|-------------------------------------|----------|------|----------|
-|HW1 |Week 2-3| Data Munging, Cleaning, Simple plots| ~ ???   |[Download](https://github.com/MinhwanYu/cose471_2016/blob/master/HW1.ipynb) | [Download](https://github.com/MinhwanYu/cose471_2016/blob/master/HW1_solution.ipynb) |
+|HW1 |Week 2-3| Data Munging, Cleaning, Simple plots| ~ 4.6   |[Download](https://github.com/MinhwanYu/cose471_2016/blob/master/HW1.ipynb) |  |
