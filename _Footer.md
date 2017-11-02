@@ -1,1 +1,1 @@
-Contact. minhwan90@korea.ac.kr
+Contact. minhwan_yu@korea.ac.kr
